@@ -1,0 +1,164 @@
+---
+pid: 615698
+cwd: /home/md480/ComfyUI/comedyagent/sitcom_agent
+last_command: python test.py
+last_exit_code: 1
+---
+(base) md480@hl279-cmp-04:~$ conda env list
+# conda environments:
+#
+base                  *  /home/md480/anaconda3
+centralperk              /home/md480/anaconda3/envs/centralperk
+cur_plan                 /home/md480/anaconda3/envs/cur_plan
+dpo                      /home/md480/anaconda3/envs/dpo
+dsllm                    /home/md480/anaconda3/envs/dsllm
+dsllm1                   /home/md480/anaconda3/envs/dsllm1
+dsllm2                   /home/md480/anaconda3/envs/dsllm2
+formatting               /home/md480/anaconda3/envs/formatting
+instruct                 /home/md480/anaconda3/envs/instruct
+mt_bench_101             /home/md480/anaconda3/envs/mt_bench_101
+opencompass              /home/md480/anaconda3/envs/opencompass
+
+(base) md480@hl279-cmp-04:~$ conda activate centralperk
+(centralperk) md480@hl279-cmp-04:~$ cd ComfyUI
+(centralperk) md480@hl279-cmp-04:~/ComfyUI$ cd comedyagent
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent$ ls
+document_processing_bundle.py  idea_bank_llm.py    rag_store
+document_processing.py         idea_records.jsonl  search_test.py
+document_processing_scene.py   prompt_only         test.py
+generated_scenes               rag
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent$ cd sitcom_agent
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ touchtest.py
+touchtest.py: command not found
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ touch test.py
+(centralperk) md480@hl279-cmp-04:~/Comfy
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agen
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agen
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agen
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ pip install langgraph langchain
+Collecting langgraph
+  Downloading langgraph-1.0.5-py3-none-any.whl.metadata (7.4 kB)
+Collecting langchain
+  Downloading langchain-1.2.0-py3-none-any.whl.metadata (4.9 kB)
+Collecting langchain-core>=0.1 (from langgraph)
+  Downloading langchain_core-1.2.4-py3-none-any.whl.metadata (3.7 kB)
+Collecting langgraph-checkpoint<4.0.0,>=2.1.0 (from langgraph)
+  Downloading langgraph_checkpoint-3.0.1-py3-none-any.whl.metadata (4.7 kB)
+Collecting langgraph-prebuilt<1.1.0,>=1.0.2 (from langgraph)
+  Downloading langgraph_prebuilt-1.0.5-py3-none-any.whl.metadata (5.2 kB)
+Collecting langgraph-sdk<0.4.0,>=0.3.0 (from langgraph)
+  Downloading langgraph_sdk-0.3.1-py3-none-any.whl.metadata (1.6 kB)
+Collecting pydantic>=2.7.4 (from langgraph)
+  Downloading pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+Collecting xxhash>=3.5.0 (from langgraph)
+  Using cached xxhash-3.6.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (13 kB)
+Collecting ormsgpack>=1.12.0 (from langgraph-checkpoint<4.0.0,>=2.1.0->langgraph)
+  Downloading ormsgpack-1.12.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.2 kB)
+Requirement already satisfied: httpx>=0.25.2 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from langgraph-sdk<0.4.0,>=0.3.0->langgraph) (0.28.1)
+Collecting orjson>=3.10.1 (from langgraph-sdk<0.4.0,>=0.3.0->langgraph)
+  Downloading orjson-3.11.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (41 kB)
+Collecting jsonpatch<2.0.0,>=1.33.0 (from langchain-core>=0.1->langgraph)
+  Downloading jsonpatch-1.33-py2.py3-none-any.whl.metadata (3.0 kB)
+Collecting langsmith<1.0.0,>=0.3.45 (from langchain-core>=0.1->langgraph)
+  Downloading langsmith-0.5.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: packaging<26.0.0,>=23.2.0 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from langchain-core>=0.1->langgraph) (25.0)
+Requirement already satisfied: pyyaml<7.0.0,>=5.3.0 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from langchain-core>=0.1->langgraph) (6.0.3)
+Requirement already satisfied: tenacity!=8.4.0,<10.0.0,>=8.1.0 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from langchain-core>=0.1->langgraph) (9.1.2)
+Requirement already satisfied: typing-extensions<5.0.0,>=4.7.0 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from langchain-core>=0.1->langgraph) (4.15.0)
+Collecting uuid-utils<1.0,>=0.12.0 (from langchain-core>=0.1->langgraph)
+  Downloading uuid_utils-0.12.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.1 kB)
+Collecting jsonpointer>=1.9 (from jsonpatch<2.0.0,>=1.33.0->langchain-core>=0.1->langgraph)
+  Downloading jsonpointer-3.0.0-py2.py3-none-any.whl.metadata (2.3 kB)
+Collecting requests-toolbelt>=1.0.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.1->langgraph)
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: requests>=2.0.0 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.1->langgraph) (2.32.5)
+Collecting zstandard>=0.23.0 (from langsmith<1.0.0,>=0.3.45->langchain-core>=0.1->langgraph)
+  Downloading zstandard-0.25.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.3 kB)
+Requirement already satisfied: anyio in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (4.11.0)
+Requirement already satisfied: certifi in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (2025.10.5)
+Requirement already satisfied: httpcore==1.* in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (1.0.9)
+Requirement already satisfied: idna in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (3.11)
+Requirement already satisfied: h11>=0.16 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from httpcore==1.*->httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (0.16.0)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.7.4->langgraph)
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.5 (from pydantic>=2.7.4->langgraph)
+  Using cached pydantic_core-2.41.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic>=2.7.4->langgraph)
+  Using cached typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from requests>=2.0.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.1->langgraph) (3.4.4)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from requests>=2.0.0->langsmith<1.0.0,>=0.3.45->langchain-core>=0.1->langgraph) (2.5.0)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from anyio->httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (1.3.0)
+Requirement already satisfied: sniffio>=1.1 in /home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages (from anyio->httpx>=0.25.2->langgraph-sdk<0.4.0,>=0.3.0->langgraph) (1.3.1)
+Downloading langgraph-1.0.5-py3-none-any.whl (157 kB)
+Downloading langgraph_checkpoint-3.0.1-py3-none-any.whl (46 kB)
+Downloading langgraph_prebuilt-1.0.5-py3-none-any.whl (35 kB)
+Downloading langgraph_sdk-0.3.1-py3-none-any.whl (66 kB)
+Downloading langchain-1.2.0-py3-none-any.whl (102 kB)
+Downloading langchain_core-1.2.4-py3-none-any.whl (477 kB)
+Downloading jsonpatch-1.33-py2.py3-none-any.whl (12 kB)
+Downloading langsmith-0.5.0-py3-none-any.whl (273 kB)
+Downloading pydantic-2.12.5-py3-none-any.whl (463 kB)
+Using cached pydantic_core-2.41.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+Downloading uuid_utils-0.12.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (343 kB)
+Using cached annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Downloading jsonpointer-3.0.0-py2.py3-none-any.whl (7.6 kB)
+Downloading orjson-3.11.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (139 kB)
+Downloading ormsgpack-1.12.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (211 kB)
+Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Using cached typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Using cached xxhash-3.6.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (193 kB)
+Downloading zstandard-0.25.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 50.4 MB/s  0:00:00
+Installing collected packages: zstandard, xxhash, uuid-utils, typing-inspection, pydantic-core, ormsgpack, orjson, jsonpointer, annotated-types, requests-toolbelt, pydantic, jsonpatch, langsmith, langgraph-sdk, langchain-core, langgraph-checkpoint, langgraph-prebuilt, langgraph, langchain
+Successfully installed annotated-types-0.7.0 jsonpatch-1.33 jsonpointer-3.0.0 langchain-1.2.0 langchain-core-1.2.4 langgraph-1.0.5 langgraph-checkpoint-3.0.1 langgraph-prebuilt-1.0.5 langgraph-sdk-0.3.1 langsmith-0.5.0 orjson-3.11.5 ormsgpack-1.12.1 pydantic-2.12.5 pydantic-core-2.41.5 requests-toolbelt-1.0.0 typing-inspection-0.4.2 uuid-utils-0.12.0 xxhash-3.6.0 zstandard-0.25.0
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ python test.py
+Traceback (most recent call last):
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 5, in <module>
+    class SceneState(TypedDict):
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 18, in SceneState
+    def structure_agent(state: SceneState) -> SceneState:
+NameError: name 'SceneState' is not defined
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ python test.py
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 41
+    prompt = f"""
+    ^
+IndentationError: expected an indented block after function definition on line 40
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ python test.py
+Traceback (most recent call last):
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 166, in <module>
+    final_state = app.invoke(initial_state)
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/main.py", line 3068, in invoke
+    for chunk in self.stream(
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/main.py", line 2643, in stream
+    for _ in runner.tick(
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/_runner.py", line 167, in tick
+    run_with_retry(
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/_retry.py", line 42, in run_with_retry
+    return task.proc.invoke(task.input, config)
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/_internal/_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/_internal/_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 33, in structure_agent
+    structure = llm.invoke(prompt).content
+NameError: name 'llm' is not defined
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$ python test.py
+Traceback (most recent call last):
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 166, in <module>
+    final_state = app.invoke(initial_state)
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/main.py", line 3068, in invoke
+    for chunk in self.stream(
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/main.py", line 2643, in stream
+    for _ in runner.tick(
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/_runner.py", line 167, in tick
+    run_with_retry(
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/pregel/_retry.py", line 42, in run_with_retry
+    return task.proc.invoke(task.input, config)
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/_internal/_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "/home/md480/anaconda3/envs/centralperk/lib/python3.10/site-packages/langgraph/_internal/_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "/home/md480/ComfyUI/comedyagent/sitcom_agent/test.py", line 33, in structure_agent
+    structure = llm.invoke(prompt).content
+NameError: name 'llm' is not defined
+(centralperk) md480@hl279-cmp-04:~/ComfyUI/comedyagent/sitcom_agent$

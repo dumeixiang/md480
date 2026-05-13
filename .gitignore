@@ -1,0 +1,38 @@
+# Conda
+anaconda3/
+.conda/
+
+# Cache
+.cache/
+.npm/
+.nvm/
+.vscode-server/
+.cursor-server/
+.nv/
+.triton/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ML / Large files
+checkpoints/
+models/
+outputs/
+runs/
+wandb/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Large repos you may not want
+ComfyUI/
+formatspread/
+dpo/
+open-instruct-main/
+
+# Git internals
+.git/
