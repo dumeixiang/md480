@@ -36,3 +36,6 @@ open-instruct-main/
 
 # Git internals
 .git/
+*.sh
+.bash_history
+*.history
